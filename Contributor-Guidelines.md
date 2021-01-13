@@ -2,7 +2,7 @@
 
 * Docstrings for methods
 * Minimum amount of print statements when possible.
-* Descriptive commits
+* Descriptive commits (PR number - changes) `12 - Fixed abc bug`
 * Descriptive method names
 
 ## Pull Request Guidelines

@@ -3,6 +3,7 @@
 * Docstrings for methods
 * Minimum amount of print statements when possible.
 * Descriptive commits
+* Descriptive method names
 
 ## Pull Request Guidelines
 
